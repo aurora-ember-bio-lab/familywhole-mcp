@@ -1,0 +1,18 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "com.familywhole/catalogue",
+  "title": "FamilyWhole Catalogue",
+  "description": "Search rigged 3D heroes, comics, fonts and soundtracks with EUR licence prices and free samples.",
+  "version": "1.0.0",
+  "websiteUrl": "https://familywhole.com",
+  "repository": {
+    "url": "https://github.com/aurora-ember-bio-lab/familywhole-mcp",
+    "source": "github"
+  },
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://mcp.familywhole.com/"
+    }
+  ]
+}
